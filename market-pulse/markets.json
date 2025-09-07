@@ -1,0 +1,518 @@
+{
+  "markets": [
+    {
+      "id": "WALACHERY",
+      "name": "Walachery Weekly Market",
+      "base_rate_sqft": 27
+    },
+    {
+      "id": "SATHYAMANGALAM",
+      "name": "Sathyamangalam Weekly Market",
+      "base_rate_sqft": 32
+    },
+    {
+      "id": "CHENNAI_ANNA_NAGAR",
+      "name": "Chennai – Anna Nagar Street Market",
+      "base_rate_sqft": 52
+    },
+    {
+      "id": "CHENNAI_SHOLINGANALLUR",
+      "name": "Chennai – Sholinganallur Street Market",
+      "base_rate_sqft": 52
+    },
+    {
+      "id": "KARUR_TEXTILE",
+      "name": "Karur Textile Market",
+      "base_rate_sqft": 25
+    },
+    {
+      "id": "VANIYAMBADI",
+      "name": "Vaniyambadi Weekly Market",
+      "base_rate_sqft": 25
+    },
+    {
+      "id": "GINGEE",
+      "name": "Gingee Weekly Market",
+      "base_rate_sqft": 25
+    },
+    {
+      "id": "DHARMAPURI",
+      "name": "Dharmapuri Weekly Bazaar",
+      "base_rate_sqft": 20
+    },
+    {
+      "id": "CHENNAI_MOUNT_ROAD",
+      "name": "Chennai – Mount Road Street Market",
+      "base_rate_sqft": 80
+    },
+    {
+      "id": "UDUMALPET",
+      "name": "Udumalpet Weekly Market",
+      "base_rate_sqft": 31
+    },
+    {
+      "id": "CHENNAI_T_NAGAR",
+      "name": "Chennai – T Nagar Street Market",
+      "base_rate_sqft": 68
+    },
+    {
+      "id": "PALANI",
+      "name": "Palani Weekly Market",
+      "base_rate_sqft": 32
+    },
+    {
+      "id": "VELLORE_RURAL",
+      "name": "Vellore Rural Farmers Market",
+      "base_rate_sqft": 20
+    },
+    {
+      "id": "MADURAI_CENTRAL",
+      "name": "Madurai Central Market",
+      "base_rate_sqft": 29
+    },
+    {
+      "id": "CHENNAI_CHROMEPET",
+      "name": "Chennai – Chromepet Street Market",
+      "base_rate_sqft": 50
+    },
+    {
+      "id": "NAGAPATTINAM",
+      "name": "Nagapattinam Weekly Market",
+      "base_rate_sqft": 15
+    },
+    {
+      "id": "CHENNAI_SOWCARPET",
+      "name": "Chennai – Sowcarpet Street Market",
+      "base_rate_sqft": 57
+    },
+    {
+      "id": "CHENNAI_TEYNAMPET",
+      "name": "Chennai – Teynampet Street Market",
+      "base_rate_sqft": 84
+    },
+    {
+      "id": "SIVAKASI",
+      "name": "Sivakasi Weekly Market",
+      "base_rate_sqft": 32
+    },
+    {
+      "id": "CHENNAI_TRIPLICANE",
+      "name": "Chennai – Triplicane Street Market",
+      "base_rate_sqft": 51
+    },
+    {
+      "id": "ARAKKONAM",
+      "name": "Arakkonam Weekly Market",
+      "base_rate_sqft": 31
+    },
+    {
+      "id": "POLUR",
+      "name": "Polur Weekly Santhai",
+      "base_rate_sqft": 17
+    },
+    {
+      "id": "ERODE_TURMERIC",
+      "name": "Erode Turmeric Market",
+      "base_rate_sqft": 24
+    },
+    {
+      "id": "NAMAKKAL_POULTRY",
+      "name": "Namakkal Poultry Market",
+      "base_rate_sqft": 22
+    },
+    {
+      "id": "KEELAPALAYAM",
+      "name": "Keelapalayam Weekly Bazaar",
+      "base_rate_sqft": 22
+    },
+    {
+      "id": "RANIPET",
+      "name": "Ranipet Industrial Market",
+      "base_rate_sqft": 22
+    },
+    {
+      "id": "CHENNAI_NUNGAMBAKKAM",
+      "name": "Chennai – Nungambakkam Street Market",
+      "base_rate_sqft": 100
+    },
+    {
+      "id": "CHENNAI_PARRYS_CORNER",
+      "name": "Chennai – Parrys Corner Street Market",
+      "base_rate_sqft": 89
+    },
+    {
+      "id": "TIRUV_TOWN",
+      "name": "Tiruvannamalai Town Market",
+      "base_rate_sqft": 28
+    },
+    {
+      "id": "COONOOR",
+      "name": "Coonoor Weekly Market",
+      "base_rate_sqft": 31
+    },
+    {
+      "id": "CHENNAI_PALLAVARAM",
+      "name": "Chennai – Pallavaram Street Market",
+      "base_rate_sqft": 53
+    },
+    {
+      "id": "KUMBAKONAM",
+      "name": "Kumbakonam Weekly Market",
+      "base_rate_sqft": 31
+    },
+    {
+      "id": "KRISHNAGIRI",
+      "name": "Krishnagiri Mango Market",
+      "base_rate_sqft": 21
+    },
+    {
+      "id": "KODAIKANAL",
+      "name": "Kodaikanal Weekly Market",
+      "base_rate_sqft": 19
+    },
+    {
+      "id": "AVADI",
+      "name": "Avadi Weekly Market",
+      "base_rate_sqft": 16
+    },
+    {
+      "id": "SRIPERUMBUDUR",
+      "name": "Sriperumbudur Weekly Market",
+      "base_rate_sqft": 28
+    },
+    {
+      "id": "ARANI",
+      "name": "Arani Perishables Market",
+      "base_rate_sqft": 24
+    },
+    {
+      "id": "CHENNAI_ECR_NEELANKARAI",
+      "name": "Chennai – ECR Neelankarai Street Market",
+      "base_rate_sqft": 51
+    },
+    {
+      "id": "CHEYYAR",
+      "name": "Cheyyar Weekly Market",
+      "base_rate_sqft": 17
+    },
+    {
+      "id": "PERAMBALUR",
+      "name": "Perambalur Weekly Market",
+      "base_rate_sqft": 32
+    },
+    {
+      "id": "NAGERCOIL",
+      "name": "Nagercoil Town Market",
+      "base_rate_sqft": 25
+    },
+    {
+      "id": "CHENNAI_ROYAPETTAH",
+      "name": "Chennai – Royapettah Street Market",
+      "base_rate_sqft": 106
+    },
+    {
+      "id": "CHENNAI_GEORGE_TOWN",
+      "name": "Chennai – George Town Street Market",
+      "base_rate_sqft": 73
+    },
+    {
+      "id": "THIRUVERKADU",
+      "name": "Thiruverkadu Weekly Market",
+      "base_rate_sqft": 32
+    },
+    {
+      "id": "THIRUVARUR",
+      "name": "Thiruvarur Weekly Market",
+      "base_rate_sqft": 18
+    },
+    {
+      "id": "VANAVASI",
+      "name": "Vanavasi Herbal Bazaar",
+      "base_rate_sqft": 21
+    },
+    {
+      "id": "SIVAGANGA",
+      "name": "Sivaganga Weekly Market",
+      "base_rate_sqft": 28
+    },
+    {
+      "id": "DINDIGUL",
+      "name": "Dindigul Wholesale Market",
+      "base_rate_sqft": 23
+    },
+    {
+      "id": "CHENNAI_KILPAUK",
+      "name": "Chennai – Kilpauk Street Market",
+      "base_rate_sqft": 108
+    },
+    {
+      "id": "CHENNAI_MYLAPORE",
+      "name": "Chennai – Mylapore Street Market",
+      "base_rate_sqft": 108
+    },
+    {
+      "id": "CHENNAI_THORAIPAKKAM",
+      "name": "Chennai – Thoraipakkam Street Market",
+      "base_rate_sqft": 53
+    },
+    {
+      "id": "KANCHI_SILK",
+      "name": "Kanchipuram Silk Street Market",
+      "base_rate_sqft": 27
+    },
+    {
+      "id": "CHENNAI_OMR_KARAPAKKAM",
+      "name": "Chennai – OMR Karapakkam Street Market",
+      "base_rate_sqft": 75
+    },
+    {
+      "id": "CUDDALORE",
+      "name": "Cuddalore Fish & Veg Market",
+      "base_rate_sqft": 22
+    },
+    {
+      "id": "CHENNAI_MADIPAKKAM",
+      "name": "Chennai – Madipakkam Street Market",
+      "base_rate_sqft": 75
+    },
+    {
+      "id": "CHENNAI_ALWARPET",
+      "name": "Chennai – Alwarpet Street Market",
+      "base_rate_sqft": 55
+    },
+    {
+      "id": "TIRUNELVELI",
+      "name": "Tirunelveli Junction Market",
+      "base_rate_sqft": 26
+    },
+    {
+      "id": "AVINASHI",
+      "name": "Avinashi Weekly Market",
+      "base_rate_sqft": 27
+    },
+    {
+      "id": "KATTUMANNARKOIL",
+      "name": "Kattumannarkoil Weekly Market",
+      "base_rate_sqft": 32
+    },
+    {
+      "id": "THIRUPATTUR",
+      "name": "Thirupattur Cattle Fair",
+      "base_rate_sqft": 25
+    },
+    {
+      "id": "PARAMAKUDI",
+      "name": "Paramakudi Weekly Market",
+      "base_rate_sqft": 17
+    },
+    {
+      "id": "GOBICHETTIPALAYAM",
+      "name": "Gobichettipalayam Weekly Market",
+      "base_rate_sqft": 17
+    },
+    {
+      "id": "SALEM_SHEVAPET",
+      "name": "Salem Shevapet Market",
+      "base_rate_sqft": 26
+    },
+    {
+      "id": "CHENNAI_ADYAR",
+      "name": "Chennai – Adyar Street Market",
+      "base_rate_sqft": 100
+    },
+    {
+      "id": "THANJAVUR",
+      "name": "Thanjavur Weekly Market",
+      "base_rate_sqft": 15
+    },
+    {
+      "id": "TENKASI",
+      "name": "Tenkasi Weekly Market",
+      "base_rate_sqft": 21
+    },
+    {
+      "id": "CHENGAM",
+      "name": "Chengam Agri Traders Yard",
+      "base_rate_sqft": 19
+    },
+    {
+      "id": "CHENNAI_PURASAIWALKAM",
+      "name": "Chennai – Purasaiwalkam Street Market",
+      "base_rate_sqft": 85
+    },
+    {
+      "id": "CHENNAI_VELACHERY",
+      "name": "Chennai – Velachery Street Market",
+      "base_rate_sqft": 82
+    },
+    {
+      "id": "AMBUR_LEATHER",
+      "name": "Ambur Leather Market",
+      "base_rate_sqft": 24
+    },
+    {
+      "id": "ULUNDURPET",
+      "name": "Ulundurpet Weekly Market",
+      "base_rate_sqft": 29
+    },
+    {
+      "id": "VILLUPURAM",
+      "name": "Villupuram Farmers Yard",
+      "base_rate_sqft": 19
+    },
+    {
+      "id": "RAMANATHAPURAM",
+      "name": "Ramanathapuram Weekly Market",
+      "base_rate_sqft": 32
+    },
+    {
+      "id": "JAWADHU",
+      "name": "Jawadhu Hills Tribal Market",
+      "base_rate_sqft": 15
+    },
+    {
+      "id": "KARAIKUDI",
+      "name": "Karaikudi Weekly Market",
+      "base_rate_sqft": 24
+    },
+    {
+      "id": "KARUPPUR",
+      "name": "Karuppur Weekly Market",
+      "base_rate_sqft": 23
+    },
+    {
+      "id": "THIRUVALLUR",
+      "name": "Thiruvallur Weekly Market",
+      "base_rate_sqft": 31
+    },
+    {
+      "id": "CHENNAI_KOYAMBEDU",
+      "name": "Chennai – Koyambedu Street Market",
+      "base_rate_sqft": 51
+    },
+    {
+      "id": "TIRUPUR",
+      "name": "Tirupur Weekly Market",
+      "base_rate_sqft": 20
+    },
+    {
+      "id": "VIRUDHUNAGAR",
+      "name": "Virudhunagar Weekly Market",
+      "base_rate_sqft": 15
+    },
+    {
+      "id": "CHENNAI_MEDAVAKKAM",
+      "name": "Chennai – Medavakkam Street Market",
+      "base_rate_sqft": 74
+    },
+    {
+      "id": "KALLAKURICHI",
+      "name": "Kallakurichi Weekly Market",
+      "base_rate_sqft": 20
+    },
+    {
+      "id": "CHENNAI_NAVALUR",
+      "name": "Chennai – Navalur Street Market",
+      "base_rate_sqft": 63
+    },
+    {
+      "id": "THOOTHUKUDI",
+      "name": "Thoothukudi Portside Market",
+      "base_rate_sqft": 24
+    },
+    {
+      "id": "PUDUKKOTTAI",
+      "name": "Pudukkottai Weekly Market",
+      "base_rate_sqft": 26
+    },
+    {
+      "id": "CHENNAI_TAMBARAM",
+      "name": "Chennai – Tambaram Street Market",
+      "base_rate_sqft": 61
+    },
+    {
+      "id": "CHENNAI_THIRUVANMIYUR",
+      "name": "Chennai – Thiruvanmiyur Street Market",
+      "base_rate_sqft": 54
+    },
+    {
+      "id": "METTUPALAYAM",
+      "name": "Mettupalayam Weekly Market",
+      "base_rate_sqft": 23
+    },
+    {
+      "id": "KANDAMAN",
+      "name": "Kandamanur Rural Bazaar",
+      "base_rate_sqft": 16
+    },
+    {
+      "id": "HOSUR_MANDI",
+      "name": "Hosur Mandi",
+      "base_rate_sqft": 23
+    },
+    {
+      "id": "CHENGALPATTU",
+      "name": "Chengalpattu Town Market",
+      "base_rate_sqft": 23
+    },
+    {
+      "id": "ARIYALUR",
+      "name": "Ariyalur Weekly Market",
+      "base_rate_sqft": 32
+    },
+    {
+      "id": "MAYILADUTHURAI",
+      "name": "Mayiladuthurai Weekly Market",
+      "base_rate_sqft": 21
+    },
+    {
+      "id": "GUDIYATHAM",
+      "name": "Gudiyatham Vegetable Market",
+      "base_rate_sqft": 23
+    },
+    {
+      "id": "POLLACHI",
+      "name": "Pollachi Weekly Market",
+      "base_rate_sqft": 18
+    },
+    {
+      "id": "CHENNAI_PERAMBUR",
+      "name": "Chennai – Perambur Street Market",
+      "base_rate_sqft": 71
+    },
+    {
+      "id": "PENNAGARAM",
+      "name": "Pennagaram Weekly Market",
+      "base_rate_sqft": 23
+    },
+    {
+      "id": "PANRUTI",
+      "name": "Panruti Weekly Market",
+      "base_rate_sqft": 15
+    },
+    {
+      "id": "CHENNAI_SIRUSERI",
+      "name": "Chennai – Siruseri Street Market",
+      "base_rate_sqft": 83
+    },
+    {
+      "id": "ARUNAMANGALA",
+      "name": "Arunamangala Market",
+      "base_rate_sqft": 18
+    }
+  ],
+  "seasonality": {
+    "1": 0.95,
+    "2": 0.95,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.02,
+    "6": 1.02,
+    "7": 1.03,
+    "8": 1.05,
+    "9": 1.08,
+    "10": 1.12,
+    "11": 1.15,
+    "12": 1.1
+  }
+}

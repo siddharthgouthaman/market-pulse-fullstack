@@ -1,0 +1,28 @@
+// VS Code REST Client sample. Install the extension and click 'Send Request' above each block.
+
+### Health
+GET http://127.0.0.1:8000/health
+
+### Predict (Ground floor, corner, October) — Chennai T Nagar
+POST http://127.0.0.1:8000/predict
+Content-Type: application/json
+
+{
+  "market_id": "CHENNAI_T_NAGAR",
+  "sqft": 150,
+  "floor": 0,
+  "corner": 1,
+  "month": 10
+}
+
+### Predict (First floor, non-corner, March) — Chengam
+POST http://127.0.0.1:8000/predict
+Content-Type: application/json
+
+{
+  "market_id": "CHENGAM",
+  "sqft": 120,
+  "floor": 1,
+  "corner": 0,
+  "month": 3
+}
